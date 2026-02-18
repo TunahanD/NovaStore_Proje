@@ -1,0 +1,15 @@
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.csproj.AssemblyReference.cache
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.Form1.resources
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.Properties.Resources.resources
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.csproj.GenerateResource.cache
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.csproj.CoreCompileInputs.cache
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\NovaStoreApp.exe.config
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\NovaStoreApp.exe
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\NovaStoreApp.pdb
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.exe
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStoreApp.pdb
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\itextsharp.dll
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\bin\Debug\itextsharp.xml
+C:\Users\tdone\source\repos\NovaStoreApp\NovaStoreApp\obj\Debug\NovaStor.3E62AF50.Up2Date

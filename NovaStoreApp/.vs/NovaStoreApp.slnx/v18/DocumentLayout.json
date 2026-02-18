@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DCFF46-88A9-439F-B518-278F642AC5B4}|NovaStoreApp\\NovaStoreApp.csproj|c:\\users\\tdone\\source\\repos\\novastoreapp\\novastoreapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DCFF46-88A9-439F-B518-278F642AC5B4}|NovaStoreApp\\NovaStoreApp.csproj|solutionrelative:novastoreapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DCFF46-88A9-439F-B518-278F642AC5B4}|NovaStoreApp\\NovaStoreApp.csproj|C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\novastoreapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6DCFF46-88A9-439F-B518-278F642AC5B4}|NovaStoreApp\\NovaStoreApp.csproj|solutionrelative:novastoreapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DCFF46-88A9-439F-B518-278F642AC5B4}|NovaStoreApp\\NovaStoreApp.csproj|C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\novastoreapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DCFF46-88A9-439F-B518-278F642AC5B4}|NovaStoreApp\\NovaStoreApp.csproj|solutionrelative:novastoreapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\NovaStoreApp\\Form1.cs",
+              "RelativeDocumentMoniker": "NovaStoreApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\NovaStoreApp\\Form1.cs",
+              "RelativeToolTip": "NovaStoreApp\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:09:46.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\NovaStoreApp\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "NovaStoreApp\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\NovaStoreApp\\DatabaseHelper.cs",
+              "RelativeToolTip": "NovaStoreApp\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:09:23.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\NovaStoreApp\\Form1.cs",
+              "RelativeDocumentMoniker": "NovaStoreApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\tdone\\source\\repos\\NovaStoreApp\\NovaStoreApp\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "NovaStoreApp\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:08:57.399Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
